@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Flex Box</title>
+    <style>
+        .wadah_flex {
+            /* Menjadi fleksibel dengan mengatur property display dengan nilai flex */
+            display: flex;
+            background-color: blueviolet;
+            /* flex-direction: column; */
+            /* flex-wrap: wrap; */
+            /* flex-flow: row wrap; */
+            /* justify-content: space-between; */
+        }
+        .wadah_flex > div {
+            background-color: aqua;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wadah_flex">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+    </div>
+    <p> 
+        Kesimpulan skenario 1 adalah : dengan menambahkan background-color 
+        akan membuat warna background dari div menjadi biru.
+    </p>
+    <p> 
+        Kesimpulan skenario 2 adalah : membuat setiap div anak dari class wadah_flex 
+        menjadi seperti memiliki kotak tersendiri di dalam nya.
+    </p>
+    <p> 
+        Kesimpulan skenario 3 adalah : menambahkan flex-direction dengan nilai column 
+        akan membuat anak div menjadi baris kebawah dan column-reverse akan membalikkan 
+        nilainya. Sedangkan nilai row akan membuat anak div menjadi baris kesamping 
+        dan row-reverse akan membalikkan nilainya.
+    </p>
+    <p> 
+        Kesimpulan skenario 4 adalah : menambahkan flex-wrap dengan nilai wrap akan
+        membuat anak div selalu terlihat ketika halaman di perkecil, nilai nowrap 
+        adalah kebalikan dari wrap atau default sebelum ditambahkan kode flex-wrap, 
+        dan nilai wrap-reverse sama seperti wrap tetapi akan membalikkan nilainya.
+    </p>
+    <p> 
+        Kesimpulan skenario 5 adalah : kode flex-flow: adalah penggabungan dari 
+        flex-direction dan flex-wrap, dengan nilai pertama untuk flex-direction dan
+        nilai kedua untuk flex-wrap.
+    </p>
+    <p> 
+        Kesimpulan skenario 6 adalah : kode justify-content: digunakan untuk pengaturan 
+        posisi konten atau anak div seperti berada di tengah, kanan, kiri, berjarak, dll.
+    </p>
+</body>
+</html>
